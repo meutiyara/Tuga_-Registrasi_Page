@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, instial-scale=1.0">
+    <title>Registrasi Page</title>
+
+
+    <!-- link pemanggil css -->
+     <link rel="stylesheet" href="registrasi.css">
+
+</head>
+<body>
+
+    <!-- pembungkus form registrasi -->
+     <div class="registrasi-conteiner">
+
+        <!-- judul -->
+         <h2>Registrasi</h2>
+
+         <form>
+            <!--from input -->
+        <div class="from-input">
+            <p>Name</p>
+            <input> type="text" id="username" placeholder="username" require>
+         </div>
+
+         <div  class="from-input">
+            <p>Email</p>
+            <input type="text" id="email" placeholder="email" require>
+         </div>
+
+         <div class="form-input">
+            <p>Password</p>
+            <input type="text" id="password" placeholder="password" require>
+         </div>
+
+         <div class="from-input">
+            <p>Confirm Password</p>
+            <input type="password" id="password" placeholder="password" require>
+         </div>
+
+         <!-- tombol untuk Registrasi -->
+          <button type="submit">SignUp</button>
+
+          <p> class="to-login">Have a account?
+            <a href=""SignIn</a>
+            </p>
+
+        </form>
+
+
+    </div>
+
+</body>
+</html>
+            
